@@ -19,5 +19,5 @@ MySQL, Excel
 
 ## Screenshots of Charts
 ![Patients by Obsession Type](obsession.png)
-![Severity by Obsession Type]
+![Severity by Obsession Type](severityobsession.png)
 ![Patients by Compulsion Type](compulsion.png)
